@@ -9,8 +9,8 @@ export default function About() {
         About Me
       </Reveal>
 
-      <div className="mt-8 grid items-center gap-[50px] md:grid-cols-[0.8fr_1.2fr]">
-        <Reveal className="relative mx-auto max-w-[340px] md:max-w-none">
+      <div className="mt-8 grid items-center gap-[50px] md:grid-cols-[1.2fr_0.8fr]">
+        <Reveal className="relative mx-auto max-w-[340px] md:order-2 md:max-w-none">
           <Image
             src="/profile.jpeg"
             alt="Janet Kyalo"
@@ -21,7 +21,7 @@ export default function About() {
           />
         </Reveal>
 
-        <Reveal>
+        <Reveal className="md:order-1">
           <h3 className="mb-4 font-display text-[26px] text-burgundy">
             A passionate developer turning ideas into code.
           </h3>
