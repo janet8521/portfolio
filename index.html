@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Janet Kyalo — Software Engineer & Full-Stack Developer. Portfolio showcasing projects, skills, and contact information.">
+    <title>Janet Kyalo | Software Engineer & Full-Stack Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Janet<span>Kyalo</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO / HOME ===== -->
+    <header class="hero" id="home">
+        <div class="hero-content reveal">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1>Janet <span class="highlight">Kyalo</span></h1>
+            <p class="hero-subtitle">Software Engineer &amp; Full-Stack Developer</p>
+            <p class="hero-text">I build clean, efficient and reliable web applications that solve real problems.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+            </div>
+            <div class="hero-socials">
+                <a href="https://github.com/janke201" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Twitter / X"><i class="fab fa-x-twitter"></i></a>
+                <a href="mailto:kyalojanet671@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down" aria-label="Scroll to about"><i class="fas fa-chevron-down"></i></a>
+    </header>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section">
+        <h2 class="section-title reveal">About Me</h2>
+        <div class="about-wrapper">
+            <div class="about-image reveal">
+                <img src="my image.jpeg" alt="Janet Kyalo">
+            </div>
+            <div class="about-content reveal">
+                <h3>A passionate developer turning ideas into code.</h3>
+                <p>
+                    I am a software engineer focused on building clean, efficient and scalable
+                    applications. I enjoy working across the full stack — crafting intuitive
+                    interfaces on the front end and robust, well-structured logic on the back end.
+                </p>
+                <p>
+                    I'm currently expanding my expertise in modern full-stack workflows, API
+                    integration and database design, and I love collaborating on projects that
+                    make a real impact.
+                </p>
+
+                <h4 class="skills-heading">Skills &amp; Technologies</h4>
+                <div class="skills">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>React</span>
+                    <span>Node.js</span>
+                    <span>Supabase</span>
+                    <span>Git</span>
+                    <span>REST APIs</span>
+                </div>
+
+                <a href="#contact" class="btn btn-primary about-btn">Let's Work Together</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section section-project">
+        <h2 class="section-title reveal">Projects</h2>
+        <p class="section-subtitle reveal">A selection of things I've built.</p>
+        <div class="project-grid">
+            <article class="project-card reveal">
+                <div class="project-icon"><i class="fas fa-truck-fast"></i></div>
+                <h3>Virtus Ledger</h3>
+                <p>A delivery record logging system integrating the WhatsApp Business API and Supabase for real-time tracking and reporting.</p>
+                <div class="project-tags">
+                    <span>JavaScript</span><span>Supabase</span><span>WhatsApp API</span>
+                </div>
+                <div class="project-links">
+                    <a href="#" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Live Demo</a>
+                    <a href="https://github.com/janke201" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                </div>
+            </article>
+
+            <article class="project-card reveal">
+                <div class="project-icon"><i class="fas fa-graduation-cap"></i></div>
+                <h3>EduConnect</h3>
+                <p>A web platform designed to seamlessly connect students with expert tutors, featuring scheduling and profile matching.</p>
+                <div class="project-tags">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+                <div class="project-links">
+                    <a href="#" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Live Demo</a>
+                    <a href="https://github.com/janke201" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                </div>
+            </article>
+
+            <article class="project-card reveal">
+                <div class="project-icon"><i class="fas fa-laptop-code"></i></div>
+                <h3>Portfolio Website</h3>
+                <p>This responsive portfolio site, hand-built with semantic HTML, modern CSS and vanilla JavaScript — fully mobile-friendly.</p>
+                <div class="project-tags">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+                <div class="project-links">
+                    <a href="#" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Live Demo</a>
+                    <a href="https://github.com/janke201" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section">
+        <h2 class="section-title reveal">Contact Me</h2>
+        <p class="section-subtitle reveal">Let's collaborate! Reach out for projects or opportunities.</p>
+
+        <div class="contact-wrapper">
+            <div class="contact-info reveal">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <a href="mailto:kyalojanet671@gmail.com">kyalojanet671@gmail.com</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Location</h4>
+                        <p>Nairobi, Kenya</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-share-nodes"></i>
+                    <div>
+                        <h4>Social</h4>
+                        <div class="contact-socials">
+                            <a href="https://github.com/janke201" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Twitter / X"><i class="fab fa-x-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form reveal" id="contactForm" novalidate>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" required>
+                    <small class="error-msg"></small>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                    <small class="error-msg"></small>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                    <small class="error-msg"></small>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+                <p class="form-status" id="formStatus" role="status"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="footer-socials">
+            <a href="https://github.com/janke201" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Twitter / X"><i class="fab fa-x-twitter"></i></a>
+            <a href="mailto:kyalojanet671@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+        <p>&copy; <span id="year"></span> Janet Kyalo. All rights reserved.</p>
+    </footer>
+
+    <!-- Back to top -->
+    <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+
+    <script src="main.js"></script>
+</body>
+</html>
