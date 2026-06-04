@@ -123,7 +123,7 @@ img { max-width: 100%; display: block; }
     background:
         radial-gradient(circle at 20% 30%, rgba(212,175,55,0.15), transparent 40%),
         radial-gradient(circle at 80% 70%, rgba(212,175,55,0.10), transparent 45%),
-        linear-gradient(135deg, var(--burgundy-deep), var(--burgundy-dark) 55%, var(--burgundy));
+        linear-gradient(135deg, #2b2b2b, #1f1f1f 55%, #333333);
 }
 .hero-greeting {
     color: var(--gold);
