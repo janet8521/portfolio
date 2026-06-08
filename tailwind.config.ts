@@ -24,7 +24,7 @@ const config: Config = {
       },
       fontFamily: {
         sans: ["var(--font-montserrat)", "sans-serif"],
-        display: ["var(--font-playfair)", "serif"],
+        display: ["var(--font-montserrat)", "sans-serif"],
       },
       maxWidth: {
         content: "1140px",
