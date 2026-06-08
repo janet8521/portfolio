@@ -1,4 +1,4 @@
-Jimport type { Config } from "tailwindcss";
+import type { Config } from "tailwindcss";
 
 const config: Config = {
   content: [
@@ -23,7 +23,7 @@ const config: Config = {
         muted: "#6e6e6e",
       },
       fontFamily: {
-        sans: ["var(--font-poppins)", "sans-serif"],
+        sans: ["var(--font-montserrat)", "sans-serif"],
         display: ["var(--font-playfair)", "serif"],
       },
       maxWidth: {
